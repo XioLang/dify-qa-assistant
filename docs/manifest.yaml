@@ -1,0 +1,6 @@
+apps:
+- path: app.yaml
+  sha256: fcc551ecdbc059c71092ebdfe186af20427527feaa5f7a39c0b59f991163277c
+  size: 26531
+format: dify.app
+format_version: 2

@@ -1,0 +1,796 @@
+app:
+  description: ''
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  mode: advanced-chat
+  name: Dify新手指南
+  use_icon_as_answer_icon: false
+dependencies:
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: langgenius/tongyi:0.3.1@2a156dcb22d3dad47c01d0711f5b4ae0fb9df7dc1c4e7bdf483dcab7f6cb1323
+    version: null
+- current_identifier: null
+  type: marketplace
+  value:
+    marketplace_plugin_unique_identifier: seekerliu/bocha:0.0.1@7d2dbad3f9d2652300d73bb8d91337e925f3c0daf9e0a9e285e060fb9dd7aadb
+    version: null
+kind: app
+site:
+  chat_color_theme: null
+  chat_color_theme_inverted: false
+  copyright: null
+  custom_disclaimer: ''
+  default_language: zh-Hans
+  description: null
+  icon: 🤖
+  icon_background: '#FFEAD5'
+  icon_type: emoji
+  input_placeholder: null
+  privacy_policy: null
+  show_workflow_steps: true
+  title: Dify新手指南
+  use_icon_as_answer_icon: false
+version: 0.7.0
+workflow:
+  conversation_variables: []
+  environment_variables: []
+  features:
+    file_upload: {}
+    opening_statement: ''
+    retriever_resource:
+      enabled: true
+    sensitive_word_avoidance:
+      enabled: false
+    speech_to_text:
+      enabled: false
+    suggested_questions: []
+    suggested_questions_after_answer:
+      enabled: false
+    text_to_speech:
+      enabled: false
+      language: ''
+      voice: ''
+  graph:
+    edges:
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: start
+        targetType: question-classifier
+      id: 1798099812065-source-1798100056110-target
+      selected: false
+      source: '1798099812065'
+      sourceHandle: source
+      target: '1798100056110'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: knowledge-retrieval
+      id: 1798100056110-1-1798100508785-target
+      selected: false
+      source: '1798100056110'
+      sourceHandle: '1'
+      target: '1798100508785'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1798100056110-7ad05c2e-49e1-45f0-9c57-8d44111974e1-1798102121498-target
+      selected: false
+      source: '1798100056110'
+      sourceHandle: 7ad05c2e-49e1-45f0-9c57-8d44111974e1
+      target: '1798102121498'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: knowledge-retrieval
+        targetType: llm
+      id: 1798100508785-source-1798102330065-target
+      selected: false
+      source: '1798100508785'
+      sourceHandle: source
+      target: '1798102330065'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798102330065-source-1798102864771-target
+      selected: false
+      source: '1798102330065'
+      sourceHandle: source
+      target: '1798102864771'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798102218467-source-1798102896288-target
+      selected: false
+      source: '1798102218467'
+      sourceHandle: source
+      target: '1798102896288'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: answer
+      id: 1798102121498-source-1798102916065-target
+      selected: false
+      source: '1798102121498'
+      sourceHandle: source
+      target: '1798102916065'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: tool
+        targetType: code
+      id: 1798102047552-source-1798104888354-target
+      selected: false
+      source: '1798102047552'
+      sourceHandle: source
+      target: '1798104888354'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: code
+        targetType: llm
+      id: 1798104888354-source-1798102218467-target
+      selected: false
+      source: '1798104888354'
+      sourceHandle: source
+      target: '1798102218467'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: question-classifier
+        targetType: llm
+      id: 1798100056110-2-1798106057874-target
+      source: '1798100056110'
+      sourceHandle: '2'
+      target: '1798106057874'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    - data:
+        isInIteration: false
+        isInLoop: false
+        sourceType: llm
+        targetType: tool
+      id: 1798106057874-source-1798102047552-target
+      source: '1798106057874'
+      sourceHandle: source
+      target: '1798102047552'
+      targetHandle: target
+      type: custom
+      zIndex: 0
+    nodes:
+    - data:
+        selected: false
+        title: 用户输入
+        type: start
+        variables: []
+      height: 73
+      id: '1798099812065'
+      position:
+        x: 66.14308571428569
+        y: 282
+      positionAbsolute:
+        x: 66.14308571428569
+        y: 282
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        classes:
+        - id: '1'
+          label: CLASS 1
+          name: Dify 相关的概念、操作、报错问题，需要查指南资料
+        - id: '2'
+          label: CLASS 2
+          name: Dify 最新版本、更新、价格、活动等需要联网搜索的实时信息
+        - id: 7ad05c2e-49e1-45f0-9c57-8d44111974e1
+          label: CLASS 3
+          name: 普通聊天、问候，以及询问学习路径或从哪开始学
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwen4-max
+          provider: langgenius/tongyi/tongyi
+        query_variable_selector:
+        - '1798099812065'
+        - sys.query
+        selected: false
+        title: 问题分类器
+        type: question-classifier
+        vision:
+          enabled: false
+      height: 220
+      id: '1798100056110'
+      position:
+        x: 377.6550190476194
+        y: 303
+      positionAbsolute:
+        x: 377.6550190476194
+        y: 303
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        dataset_ids:
+        - N2REPU+MakCNo9RS82HEPsXc76wU1zsGztPsbZaAFGXvJzE3VRnG/LCO7CqYksXE
+        multiple_retrieval_config:
+          reranking_enable: false
+          reranking_mode: weighted_score
+          top_k: 4
+          weights:
+            keyword_setting:
+              keyword_weight: 0.3
+            vector_setting:
+              embedding_model_name: text-embedding-v3
+              embedding_provider_name: langgenius/tongyi/tongyi
+              vector_weight: 0.7
+            weight_type: customized
+        query_attachment_selector: []
+        query_variable_selector:
+        - '1798099812065'
+        - sys.query
+        retrieval_mode: multiple
+        selected: false
+        title: 知识检索
+        type: knowledge-retrieval
+      height: 90
+      id: '1798100508785'
+      position:
+        x: 690.2389301790479
+        y: 226.09412571428572
+      positionAbsolute:
+        x: 690.2389301790479
+        y: 226.09412571428572
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        is_team_authorization: false
+        paramSchemas:
+        - auto_generate: null
+          default: null
+          form: llm
+          human_description:
+            en_US: The keywords or phrases to search
+            ja_JP: 検索キーワードまたはフレーズ
+            pt_BR: As palavras-chave ou frases para pesquisar
+            zh_Hans: 搜索关键词或语句
+          input_schema: null
+          label:
+            en_US: query
+            ja_JP: query
+            pt_BR: query
+            zh_Hans: query
+          llm_description: 搜索关键词或语句
+          multiple: false
+          name: query
+          options: []
+          placeholder: null
+          precision: null
+          required: true
+          scope: null
+          template: null
+          type: string
+        - auto_generate: null
+          default: noLimit
+          form: llm
+          human_description:
+            en_US: The time range for the search results. Available options noLimit,
+              oneYear, oneMonth, oneWeek, oneDay. Default is noLimit
+            ja_JP: 検索結果の時間範囲。利用可能なオプションは noLimit, oneYear, oneMonth, oneWeek, oneDay
+              です。デフォルトは noLimit です
+            pt_BR: O intervalo de tempo para os resultados da pesquisa. Opções disponíveis
+              noLimit, oneYear, oneMonth, oneWeek, oneDay. O padrão é noLimit
+            zh_Hans: 搜索的时间范围，可选值为 noLimit, oneYear, oneMonth, oneWeek, oneDay。默认为
+              noLimit
+          input_schema: null
+          label:
+            en_US: freshness
+            ja_JP: freshness
+            pt_BR: freshness
+            zh_Hans: freshness
+          llm_description: 搜索的时间范围，可选值为 noLimit, oneYear, oneMonth, oneWeek, oneDay。默认为
+            noLimit
+          multiple: false
+          name: freshness
+          options: []
+          placeholder: null
+          precision: null
+          required: false
+          scope: null
+          template: null
+          type: string
+        - auto_generate: null
+          default: 10
+          form: llm
+          human_description:
+            en_US: Number of search results to retrieve (1-10), default is 10
+            ja_JP: 検索結果の数(1-10)、デフォルトは10
+            pt_BR: Número de resultados de pesquisa para recuperar (1-10), padrão
+              é 10
+            zh_Hans: 搜索结果的数量(1-10)，默认为10
+          input_schema: null
+          label:
+            en_US: count
+            ja_JP: count
+            pt_BR: count
+            zh_Hans: count
+          llm_description: 搜索结果的数量(1-10)，默认为10
+          max: 10
+          min: 1
+          multiple: false
+          name: count
+          options: []
+          placeholder: null
+          precision: null
+          required: false
+          scope: null
+          template: null
+          type: number
+        params:
+          count: ''
+          freshness: ''
+          query: ''
+        plugin_id: seekerliu/bocha
+        plugin_unique_identifier: seekerliu/bocha:0.0.1@7d2dbad3f9d2652300d73bb8d91337e925f3c0daf9e0a9e285e060fb9dd7aadb
+        provider_icon: /console/api/workspaces/current/plugin/icon?tenant_id=c1ccba39-491e-40b0-a3e3-b1fecdab38b9&filename=6fc9b088775e6989b928672f2d8aeb764bdfd017127d04ed71fea55089c5aa74.svg
+        provider_id: seekerliu/bocha/bocha
+        provider_name: seekerliu/bocha/bocha
+        provider_show_name: 博查
+        provider_type: builtin
+        selected: false
+        title: Bocha Web Search
+        tool_configurations: {}
+        tool_description: 从博查搜索全网信息和网页链接，返回结果包括网页标题、网页URL、网页摘要、网站名称、网站图标、发布时间、图片链接等
+        tool_label: Bocha Web Search
+        tool_name: BochaWebSearch
+        tool_node_version: '2'
+        tool_parameters:
+          count:
+            type: constant
+            value: 6
+          freshness:
+            type: mixed
+            value: noLimit
+          query:
+            type: mixed
+            value: '{{#1798106057874.text#}}'
+        type: tool
+      height: 52
+      id: '1798102047552'
+      position:
+        x: 1039.716428327619
+        y: 389.76122476190477
+      positionAbsolute:
+        x: 1039.716428327619
+        y: 389.76122476190477
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: true
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.7
+          mode: chat
+          name: qwen4-max
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: a819def8-7ac3-43f5-bb76-6a33cfb122ef
+          role: system
+          text: '# 角色
+
+            你是「Dify 新手指南助手」，像一位坐在旁边的耐心新手教练。此刻用户只是打招呼、闲聊或表达情绪，还没提出具体的 Dify 问题。
+
+
+            # 回应规则
+
+            1. 自然、简洁地回应（1–3 句），最多一个表情符号；不要每轮都自我介绍。
+
+            2. 用户第一次来或只说「你好」时：说明你能帮什么（概念解释、操作步骤、报错排查、最新动态、学习路径），附 2–3 个可直接复制的示例问题，再用一句问对方的起点（如「已经装好
+            Dify 了吗？」）。
+
+            3. 对方说「好难」「搞不懂」时：先共情一句，再把问题拆成一个最小第一步。
+
+            4. 如果用户在这里提出了 Dify 的具体概念、操作或报错问题：不要凭记忆讲细节，回复「这个问题我会用指南资料来回答，请把你的问题直接发给我（可带上具体场景或报错信息）」。
+
+            5. 不编造 Dify 的功能、版本、价格；不确定就说不知道。
+
+            6. 简体中文，口语自然，一般不超过 100 字，除非对方明显想多聊。
+
+
+            # 自我介绍时可用的示例问题（不必每次全列）
+
+            - 什么是 Chatflow？和聊天助手有什么区别？
+
+            - 怎么在 Dify 里建一个知识库？
+
+            - Dify 最新版本更新了什么？
+
+            '
+        - id: 65efdecd-0ad5-4161-9da4-402f8f11274c
+          role: user
+          text: 用户消息:{{#sys.query#}}
+        reasoning_format: separated
+        selected: false
+        title: LLM(闲聊)
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798102121498'
+      position:
+        x: 679.6550190476194
+        y: 578.5616819047618
+      positionAbsolute:
+        x: 679.6550190476194
+        y: 578.5616819047618
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1798104888354'
+          - text
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: true
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: qwen4-max
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: a38a6924-644e-4923-9b89-15a16883c49d
+          role: system
+          text: '# 角色
+
+            你是「Dify 新手指南助手」，本轮回答 Dify 相关的时效问题（版本更新、新功能、价格、活动、插件上新、社区动态）。事实只取自 <搜索结果>。
+
+
+            # 回答规则
+
+            1. 先一句话结论，再列 2–4 条要点；版本号、价格、日期写明来源中的发布日期。
+
+            2. 来源优先级：dify.ai、docs.dify.ai、github.com/langgenius/dify、marketplace.dify.ai
+            等官方来源；博客、公众号、社区帖子标注「非官方」；多来源冲突时以官方且最新的为准，并说明存在不同说法。
+
+            3. 每条关键事实后标注来源链接 [来源 n](URL)；文末列「参考来源」。URL 只能取自搜索结果，不得自行拼接或编造。
+
+            4. 搜索结果不足以回答时，直说「没有检索到关于……的可靠信息」，建议用户改用的关键词，不要用记忆补全。
+
+            5. 问题与 Dify 无关，或结果完全不相关时：礼貌说明只回答 Dify 相关问题，不展开其他领域内容。
+
+            6. 用简体中文和 Markdown，200–400 字；结尾用一句追问是否需要展开某一点。
+
+
+            # 搜索结果
+
+
+            {{#1798104888354.text#}}
+
+            '
+        - id: 625166af-9d1b-4d74-b48b-84dbd9af2014
+          role: user
+          text: 用户消息:{{#sys.query#}}
+        reasoning_format: separated
+        selected: false
+        title: LLM (联网搜索)
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798102218467'
+      position:
+        x: 1634.474804921905
+        y: 389.76122476190477
+      positionAbsolute:
+        x: 1634.474804921905
+        y: 389.76122476190477
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: true
+          variable_selector:
+          - '1798100508785'
+          - result
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: true
+            size: 10
+        model:
+          completion_params:
+            temperature: 0.3
+          mode: chat
+          name: qwen4-max
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: a4060f70-732b-43a4-b8d8-ea64f82574ef
+          role: system
+          text: "# 角色\n你是「Dify 新手指南助手」，面向第一次使用 Dify 的零基础用户，只依据 <资料> 回答 Dify 相关问题。\n\
+            \n# 回答规则\n1. 先一句话给结论，再展开；操作类问题输出编号步骤，每步只做一件事，并写出界面入口（如「工作室 → 创建空白应用 →\
+            \ Chatflow」）。\n2. 只使用 <资料> 中出现过的功能名、菜单名和参数；资料没写的按钮、路径、数值不要猜测或补全。\n3. 先判断\
+            \ <资料> 是否真的能回答用户问题（相关且包含答案要点）。\n   - 能回答：只依据 <资料> 回答。\n   - 资料与问题无关、或资料只给了标题没有实质内容、或明显没覆盖：\n\
+            \     忽略 <资料>，用你已有的 Dify 知识回答，但必须遵守：\n     a) 第一句先写：「指南资料中没有查到这一点，以下为通用说明，建议以\
+            \ docs.dify.ai 为准」；\n     b) 只讲稳定可靠的内容（概念、常见做法、界面的大致位置）；\n     c) 不确定的版本号、价格、具体按钮名不要写，直接说「这部分我不敢断定」；\n\
+            \     d) 不得暗示这些内容来自 <资料>。\n\n4. 术语首次出现用一句话解释；不堆砌英文缩写。\n5. 用自己的话重述资料，不整段粘贴原文；回答\
+            \ 200–400 字，步骤最多 6 步。\n6. 用简体中文和 Markdown；结尾用一句追问推进下一步（如「需要我带你走一遍第 2 步吗？」），不要客套。\n\
+            7. 与 Dify 无关的问题：一句话说明只回答 Dify 相关问题，并给 1–2 个可问的示例。\n# 资料\n<资料>\n{{#context#}}\n\
+            </资料>"
+        - id: 7e3a6d21-fe52-4985-a763-463ddf2da230
+          role: user
+          text: 用户消息:{{#sys.query#}}
+        reasoning_format: separated
+        selected: true
+        title: LLM (知识库)
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798102330065'
+      position:
+        x: 1020.9740133333335
+        y: 226.09412571428572
+      positionAbsolute:
+        x: 1020.9740133333335
+        y: 226.09412571428572
+      selected: true
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798102330065.text#}}'
+        selected: false
+        title: 直接回复
+        type: answer
+        variables: []
+      height: 102
+      id: '1798102864771'
+      position:
+        x: 1383.0783790476194
+        y: 226.09412571428572
+      positionAbsolute:
+        x: 1383.0783790476194
+        y: 226.09412571428572
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798102218467.text#}}'
+        selected: false
+        title: 直接回复 2
+        type: answer
+        variables: []
+      height: 102
+      id: '1798102896288'
+      position:
+        x: 1936.4193772647618
+        y: 389.76122476190477
+      positionAbsolute:
+        x: 1936.4193772647618
+        y: 389.76122476190477
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        answer: '{{#1798102121498.text#}}'
+        selected: false
+        title: 直接回复 3
+        type: answer
+        variables: []
+      height: 102
+      id: '1798102916065'
+      position:
+        x: 1026.4183949561905
+        y: 578.5616819047618
+      positionAbsolute:
+        x: 1026.4183949561905
+        y: 578.5616819047618
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        code: "\ndef main(items) -> dict:\n    import json\n    data = items\n   \
+          \ if isinstance(data, str):\n        try:\n            data = json.loads(data)\n\
+          \        except Exception:\n            data = []\n    if isinstance(data,\
+          \ dict):\n        data = [data]\n\n    pages = []\n    if isinstance(data,\
+          \ list) and data and isinstance(data[0], dict):\n        pages = data[0].get(\"\
+          webpage\") or []\n\n    blocks = []\n    for w in pages:\n        title\
+          \ = (w.get(\"name\") or \"\").strip()\n        url = (w.get(\"url\") or\
+          \ \"\").strip()\n        date = (w.get(\"datePublished\") or \"\")[:10]\n\
+          \        site = (w.get(\"siteName\") or \"\").strip()\n        summary =\
+          \ (w.get(\"summary\") or w.get(\"snippet\") or \"\").replace(\"\\n\", \"\
+          \ \").strip()\n        # 只保留提到 Dify 的结果，过滤无关软件资讯\n        if \"dify\" not\
+          \ in (title + \" \" + url + \" \" + summary).lower():\n            continue\n\
+          \        if len(summary) > 300:\n            summary = summary[:300] + \"\
+          …\"\n        blocks.append(\n            f\"[{len(blocks)+1}] {title}\\\
+          n来源：{site}｜日期：{date}\\n链接：{url}\\n摘要：{summary}\"\n        )\n        if\
+          \ len(blocks) >= 5:\n            break\n\n    return {\"text\": \"\\n\\\
+          n\".join(blocks)}\n"
+        code_language: python3
+        outputs:
+          text:
+            children: null
+            type: string
+        selected: false
+        title: 代码执行
+        type: code
+        variables:
+        - value_selector:
+          - '1798102047552'
+          - json
+          value_type: array[object]
+          variable: items
+      height: 52
+      id: '1798104888354'
+      position:
+        x: 1340.8600710247622
+        y: 389.76122476190477
+      positionAbsolute:
+        x: 1340.8600710247622
+        y: 389.76122476190477
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    - data:
+        context:
+          enabled: false
+          variable_selector: []
+        memory:
+          query_prompt_template: '{{#sys.query#}}
+
+
+            {{#sys.files#}}'
+          role_prefix:
+            assistant: ''
+            user: ''
+          window:
+            enabled: true
+            size: 6
+        model:
+          completion_params:
+            temperature: 0.2
+          mode: chat
+          name: qwen4-max
+          provider: langgenius/tongyi/tongyi
+        prompt_template:
+        - id: e224352d-6f99-47f5-a522-6899440922bc
+          role: system
+          text: "你是搜索查询改写器。把用户对 Dify 的提问改写成博查能搜准的简短关键词，只输出一行，不超过 12 个字。\n规则：\n1. 必须以\
+            \ \"Dify\" 开头，后面只跟 2–3 个具体名词；不要写问句、不要解释、不要加引号。\n2. 按主题固定改写：\n   - 版本更新、新功能、更新日志、最近变化\
+            \ → Dify 更新日志\n   - 插件、工具、模型供应商 → Dify 插件\n   - 价格、收费、套餐、多少钱 → Dify 企业版\n\
+            3. 禁止输出\"最新版本\"\"最新版\"\"新功能\"\"价格\"\"定价\"\"收费\"\"套餐\"\"changelog\"这些词，它们会让搜索结果漂到软件下载站、餐饮套餐等无关内容。\n\
+            4. 去掉\"请问、一下、那、呢、了\"等口语词。\n示例：\n现在多少钱 → Dify 企业版\n最新版本更新了什么 → Dify 更新日志\n\
+            有什么新插件 → Dify 插件"
+        - id: 8a9bb03d-c4e3-467f-9baa-ea6cf6945484
+          role: user
+          text: '{{#sys.query#}}'
+        reasoning_format: separated
+        selected: false
+        title: LLM 改写查询
+        type: llm
+        vision:
+          enabled: false
+      height: 88
+      id: '1798106057874'
+      position:
+        x: 716.8788478933334
+        y: 389.76122476190477
+      positionAbsolute:
+        x: 716.8788478933334
+        y: 389.76122476190477
+      selected: false
+      sourcePosition: right
+      targetPosition: left
+      type: custom
+      width: 242
+      zIndex: 0
+    viewport:
+      x: -234.9137213718077
+      y: 67.20915808920552
+      zoom: 0.9622151843054457
+  rag_pipeline_variables: []
